@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Strato — Le stockage cloud qui s'adapte à votre équipe</title>
+  </head>
+  <body>
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="site-header">
+      <div class="header-row">
+        <a class="logo" href="#top">
+          <svg
+            class="logo-mark"
+            viewBox="0 0 28 28"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <rect x="1" y="1" width="26" height="26" rx="7" fill="#2E6F52" />
+            <line
+              x1="14"
+              y1="6"
+              x2="14"
+              y2="22"
+              stroke="white"
+              stroke-width="2"
+              stroke-dasharray="2.5 3"
+            />
+            <circle cx="14" cy="6" r="2" fill="white" />
+            <circle cx="14" cy="22" r="2" fill="white" />
+          </svg>
+          Stra<span>to</span>
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#tarifs">Tarifs</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 6h18M3 12h18M3 18h18"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+
+        <div class="header-actions">
+          <button class="btn-ghost" type="button">Connexion</button>
+          <button class="btn-primary" type="button">Essayer gratuitement</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <main id="top">
+      <section class="hero">
+        <span class="eyebrow">Strato Cloud</span>
+        <h1>Le stockage cloud qui s'adapte à la taille de votre équipe</h1>
+        <p class="lead">
+          Centralisez vos fichiers, partagez-les en toute sécurité et faites évoluer votre espace de
+          stockage au même rythme que votre activité — sans mauvaise surprise sur la facture.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button">Essayer gratuitement</button>
+          <a class="btn-ghost" href="#tarifs">Voir les tarifs</a>
+        </div>
+        <div class="stats-row">
+          <span><strong>12 000+</strong> équipes</span>
+          <span><strong>99,9 %</strong> de disponibilité</span>
+          <span><strong>24/7</strong> support</span>
+        </div>
+      </section>
+
+      <div class="ticket-divider"></div>
+
+      <!-- ===================== TARIFS ===================== -->
+      <section class="pricing-section" id="tarifs">
+        <div class="section-head">
+          <h2>Choisissez votre forfait</h2>
+          <p>Trois formules simples. Changez ou annulez à tout moment, sans engagement.</p>
+        </div>
+
+        <div class="grid">
+          <pricing-card
+            title="Forfait de base"
+            price="9,99"
+            period="/mois"
+            features='["1 Go de stockage", "Assistance de base", "Toutes les fonctionnalités principales"]'
+            cta="Démarrer l'essai"
+            accent="#3A7CA5"
+          >
+          </pricing-card>
+
+          <pricing-card
+            title="Forfait Pro"
+            price="24,99"
+            period="/mois"
+            features='["50 Go de stockage", "Assistance prioritaire 24/7", "Toutes les fonctionnalités principales", "Accès API"]'
+            cta="Démarrer l'essai"
+            accent="#D9762B"
+            featured
+          >
+          </pricing-card>
+
+          <pricing-card
+            title="Forfait Entreprise"
+            price="79,99"
+            period="/mois"
+            features='["Stockage illimité", "Gestionnaire de compte dédié", "Toutes les fonctionnalités principales", "Accès API", "SLA garanti"]'
+            cta="Contacter les ventes"
+            accent="#2E6F52"
+          >
+          </pricing-card>
+        </div>
+
+        <div id="log" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <div class="ticket-divider"></div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <svg
+                class="logo-mark"
+                viewBox="0 0 28 28"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <rect x="1" y="1" width="26" height="26" rx="7" fill="#2E6F52" />
+                <line
+                  x1="14"
+                  y1="6"
+                  x2="14"
+                  y2="22"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-dasharray="2.5 3"
+                />
+                <circle cx="14" cy="6" r="2" fill="white" />
+                <circle cx="14" cy="22" r="2" fill="white" />
+              </svg>
+              Stra<span style="color: var(--brand)">to</span>
+            </div>
+            <p>Le stockage cloud pensé pour les équipes qui grandissent vite.</p>
+          </div>
+          <div class="footer-col">
+            <h3>Produit</h3>
+            <ul>
+              <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+              <li><a href="#tarifs">Tarifs</a></li>
+              <li><a href="#">Sécurité</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Entreprise</h3>
+            <ul>
+              <li><a href="#">À propos</a></li>
+              <li><a href="#">Carrières</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Légal</h3>
+            <ul>
+              <li><a href="#">Confidentialité</a></li>
+              <li><a href="#">Conditions</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Strato. Tous droits réservés.</span>
+          <span>Fait avec soin.</span>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
